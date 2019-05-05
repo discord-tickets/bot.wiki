@@ -1,5 +1,5 @@
 ### token
-Your Discord bot application (see **Getting Started**)
+Your Discord bot application (see **[**Getting Started**](https://github.com/Eartharoid/DiscordTickets/wiki/Getting-Started)**)
 **DO NOT SHARE**
 
 ### prefix

@@ -78,7 +78,7 @@ Whether to embed messages or not
 ### logDMs
 **Default:** `true`
 
-Log DMs to log channel?
+**PRIVACY THING:** If true, any messages sent from a member to the bot will be logged in the log channel you previously defined.
 `true` / `false`
 
 

@@ -19,4 +19,4 @@ Get your bot token from [https://discordapp.com/developers/applications/me](http
 5. Copy token
 6. Paste in your `config.json` file
 
-**Further configuration information is on the next page.**
+**[Further configuration](https://github.com/Eartharoid/DiscordTickets/wiki/Configuration)**

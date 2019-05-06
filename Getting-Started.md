@@ -7,8 +7,6 @@ Download and install Node: [https://nodejs.org/en/download/](https://nodejs.org/
 # Install packages
 `cd /path/to/bot` and `npm i`
 
-# Setup
-**You need to create a `./logs/` folder in the same directory as the `index.js` file.**
 
 # Configure
 Get your bot token from [https://discordapp.com/developers/applications/me](https://discordapp.com/developers/applications/me)

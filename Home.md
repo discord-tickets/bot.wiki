@@ -22,6 +22,15 @@ Otherwise, download the [latest release zip](https://github.com/eartharoid/Disco
 
 ### Setting up
 
+#### Discord
+
+1. Get your bot token from <https://discord.com/developers/applications/me>
+2. Copy token into `user/.env` (`TOKEN=your-bot-token`)
+3. Invite your bot: `https://discord.com/api/oauth2/authorize?client_id=YOUR_BOT_ID_HERE&permissions=8&scope=bot`
+
+
+#### Run
+
 1. `cd ~/path/to/bot`, then `npm i` (or `yarn` / `pnpm`)
 2. Edit `user/.env` and `user/config.js` ([configuration](./Configuration))
 3. Start with `npm start` (or `yarn` / `pnpm`)

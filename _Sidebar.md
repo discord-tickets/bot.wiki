@@ -1,0 +1,2 @@
+- [Home](https://github.com/eartharoid/DiscordTickets/wiki/Home)
+- [Configuration](https://github.com/eartharoid/DiscordTickets/wiki/Configuration)

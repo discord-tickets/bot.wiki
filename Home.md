@@ -3,3 +3,27 @@
 See the [README](https://github.com/eartharoid/DiscordTickets#readme) for information about the project.
 
 ## Installation
+
+### Requirements
+
+A server with
+- **at least** 50mb free memory and disk space
+- Node.js v12.x or above (and NPM, Yarn, or PNPM)
+
+### Download
+
+Ideally, clone with Git.
+
+```bash
+git clone https://github.com/eartharoid/DiscordTickets.git
+```
+
+Otherwise, download the [latest release zip](https://github.com/eartharoid/DiscordTickets/releases).
+
+### Setting up
+
+1. `cd ~/path/to/bot`, then `npm i` (or `yarn` / `pnpm`)
+2. Edit `user/.env` and `user/config.js` ([configuration](./Configuration))
+3. Start with `npm start` (or `yarn` / `pnpm`)
+
+To keep it running, start it in a `screen`, use PM2, or use `systemd`.

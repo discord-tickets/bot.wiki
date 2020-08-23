@@ -11,50 +11,50 @@ Your bot token (and optionally MySQL credentials) go in `user/.env`, everything 
 ## name
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`DiscordTickets`|
+|info|name of bot, used in log files and errors|
 
 ## activities
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`['-new', 'with tickets', 'for new tickets']`|
+|info|array of activities, ` \| -help` will be appended (with correct prefix)|
 
 ## activity_type
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`['PLAYING', 'PLAYING', 'WATCHING']`|
+|info|Corrosponds with activites above|
 
 ## colour
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`#009999`|
+|info|Colour for embeds|
 
 ## err_colour
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`#E74C3C`|
+|info|Colour for error embeds|
 
 ## cooldown
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`3`|
+|info|Number of seconds for command cooldown|
 
 ## guild
 | | |
 |-|-|
-|default|``|
-|info||
+|default||
+|info|**REQUIRED:** ID of your guild|
 
 ## staff_role
 | | |
 |-|-|
-|default|``|
-|info||
+|default||
+|info|**REQUIRED**: ID of your support team role|
 
 ## tickets
 ### tickets.category

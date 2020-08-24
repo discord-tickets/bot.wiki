@@ -28,6 +28,9 @@ Otherwise, download the [latest release zip](https://github.com/eartharoid/Disco
 2. Copy token into `user/.env` (`TOKEN=your-bot-token`)
 3. Invite your bot: `https://discord.com/api/oauth2/authorize?client_id=YOUR_BOT_ID_HERE&permissions=8&scope=bot`
 
+#### Configuation
+
+With the exception of the [LICENSE](https://github.com/eartharoid/DiscordTickets/blob/master/LICENSE) *(which you should look at)*, the only files you need to edit are located in `user/`. This is also the directory used for storage.
 
 #### Run
 

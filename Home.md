@@ -32,6 +32,8 @@ Otherwise, download the [latest release zip](https://github.com/eartharoid/Disco
 
 With the exception of the [LICENSE](https://github.com/eartharoid/DiscordTickets/blob/master/LICENSE) *(which you should look at)*, the only files you need to edit are located in `user/`. This is also the directory used for storage.
 
+[Configure](https://github.com/eartharoid/DiscordTickets/wiki/Configuration/) your bot.
+
 #### Run
 
 1. `cd ~/path/to/bot`, then `npm i` (or `yarn` / `pnpm`)

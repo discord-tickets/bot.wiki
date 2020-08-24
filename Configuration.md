@@ -1,6 +1,25 @@
-# Configuration
+All configuration files are in `user/`.
 
-Your bot token (and optionally MySQL credentials) go in `user/.env`, everything else is in the main config file: `user/config.js`
+# .env
+|Setting|Required?|Info|
+|-------|---------|----|
+|TOKEN|**yes**|Discord Token|
+|ARCHIVES_KEY|if using web archives|Secret API key for DiscordTickets-Portal|
+|DB_HOST|if using MySQL|`server[:port]` for mySQL server|
+|DB_NAME|if using MySQL| Database name|
+|DB_USER|if using MySQL| Database user|
+|DB_PASS|no| Database password|
+
+
+# config.js
+
+**Important:** You **must** set values (Discord IDs) to any empty options (other than where a feature is disabled).
+
+|Setting|Default|Info|
+|-------|-------|----|
+||||
+||||
+||||
 
 ## prefix
 | | |
@@ -12,7 +31,7 @@ Your bot token (and optionally MySQL credentials) go in `user/.env`, everything 
 | | |
 |-|-|
 |default|`DiscordTickets`|
-|info|name of bot, used in log files and errors|
+|info|name of bot, used in log files and errors messages|
 
 ## activities
 | | |

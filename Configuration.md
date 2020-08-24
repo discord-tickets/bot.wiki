@@ -1,229 +1,317 @@
 All configuration files are in `user/`.
 
+# Contents
+
+- [Contents](#contents)
+- [.env](#env)
+- [config.js](#configjs)
+	- [prefix](#prefix)
+	- [name](#name)
+	- [activities](#activities)
+	- [activity_type](#activity_type)
+	- [colour](#colour)
+	- [err_colour](#err_colour)
+	- [cooldown](#cooldown)
+	- [guild](#guild)
+	- [staff_role](#staff_role)
+	- [tickets](#tickets)
+		- [tickets.category](#ticketscategory)
+		- [tickets.send_img](#ticketssend_img)
+		- [tickets.ping](#ticketsping)
+		- [tickets.text](#ticketstext)
+		- [tickets.pin](#ticketspin)
+		- [tickets.max](#ticketsmax)
+	- [transcripts](#transcripts)
+		- [transcripts.text](#transcriptstext)
+			- [transcripts.text.enabled](#transcriptstextenabled)
+			- [transcripts.text.keep_for](#transcriptstextkeep_for)
+		- [transcripts.web](#transcriptsweb)
+			- [transcripts.web.enabled](#transcriptswebenabled)
+			- [transcripts.web.server](#transcriptswebserver)
+	- [panel](#panel)
+		- [panel.title](#paneltitle)
+		- [panel.description](#paneldescription)
+		- [panel.reaction](#panelreaction)
+	- [storage](#storage)
+		- [storage.type](#storagetype)
+			- [MySQL](#mysql)
+	- [logs](#logs)
+		- [logs.files](#logsfiles)
+			- [logs.files.enabled](#logsfilesenabled)
+			- [logs.files.keep_for](#logsfileskeep_for)
+		- [logs.discord](#logsdiscord)
+			- [logs.discord.enabled](#logsdiscordenabled)
+			- [logs.discord.channel](#logsdiscordchannel)
+	- [debug](#debug)
+	- [updater](#updater)
+
 # .env
+
 |Setting|Required?|Info|
 |-------|---------|----|
 |TOKEN|**yes**|Discord Token|
 |ARCHIVES_KEY|if using web archives|Secret API key for DiscordTickets-Portal|
-|DB_HOST|if using MySQL|`server[:port]` for mySQL server|
+|DB_HOST|if using MySQL|`server[:port]` for MySQL server|
 |DB_NAME|if using MySQL| Database name|
 |DB_USER|if using MySQL| Database user|
 |DB_PASS|no| Database password|
-
 
 # config.js
 
 **Important:** You **must** set values (Discord IDs) to any empty options (other than where a feature is disabled).
 
-|Setting|Default|Info|
-|-------|-------|----|
-||||
-||||
-||||
-
 ## prefix
+
 | | |
 |-|-|
 |default|`-`|
 |info|command prefix|
 
 ## name
+
 | | |
 |-|-|
-|default|`DiscordTickets`|
+|default|`'DiscordTickets'`|
 |info|name of bot, used in log files and errors messages|
 
 ## activities
+
 | | |
 |-|-|
 |default|`['-new', 'with tickets', 'for new tickets']`|
-|info|array of activities, ` \| -help` will be appended (with correct prefix)|
+|info|array of activities, `\| -help` will be appended (with correct prefix)|
 
 ## activity_type
+
 | | |
 |-|-|
 |default|`['PLAYING', 'PLAYING', 'WATCHING']`|
 |info|Corrosponds with activites above|
 
 ## colour
+
 | | |
 |-|-|
-|default|`#009999`|
+|default|`'#009999'`|
 |info|Colour for embeds|
 
 ## err_colour
+
 | | |
 |-|-|
-|default|`#E74C3C`|
+|default|`'#E74C3C'`|
 |info|Colour for error embeds|
 
 ## cooldown
+
 | | |
 |-|-|
 |default|`3`|
 |info|Number of seconds for command cooldown|
 
 ## guild
+
 | | |
 |-|-|
 |default||
 |info|**REQUIRED:** ID of your guild|
 
+Enable developer mode in your Discord client's settings, then right click the guild and copy the ID.
+
 ## staff_role
+
 | | |
 |-|-|
 |default||
 |info|**REQUIRED**: ID of your support team role|
 
+Send `\@Role` or copy the ID from the roles page in the settings by right clicking the role with developer mode enabled.
+
 ## tickets
+
 ### tickets.category
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default||
+|info|**REQUIRED**: ID of the category for ticket channels|
+
+Create a category that can't be seen by members and copy the ID.
 
 ### tickets.send_img
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`true`|
+|info|Send an image on ticket creation? See below for details|
+
+If enabled, a random image from `user/images/` will be sent. If you want the same image to be sent every time, just make sure there is only 1 file in the directory. *Note it does not check file type or extension, any file in this directory may be randomly selected.*
+
+<details>
+<summary>Default images</summary>
+<br>
+The 3 images included are GIFs from a series called New Amsterdam. See <a href="https://github.com/eartharoid/DiscordTickets/#screenshot">README#Screenshot</a>.
+</details>
+<br>
 
 ### tickets.ping
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`'here'`|
+|info|Who to ping on ticket creation|
+|options|`'here'`, `'everyone'`, `'staff'`, `false`|
+
+Set to `false` to disable.
+`'here'` will ping all online staff, `'everyone'` and `'staff'` will ping all staff.
 
 ### tickets.text
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default| <pre>\`Hello there, {{ tag }}!<br>A member of staff will assist you shortly.<br>In the mean time, please describe your issue in as much detail as possible! :)\`</pre>|
+|info|Text inside embed description sent in new tickets|
+|placeholders|`name`, `tag`|
+
+You can use `{{ name }}` and `{{ tag }}` placeholders: `Eartharoid`, `@Eartharoid`.
 
 ### tickets.pin
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`false`|
+|info|pin the embed after sending new ticket message?|
 
 ### tickets.max
+
 | | |
 |-|-|
-|default|``|
-|info||
-
+|default|`3`|
+|info|max number of open tickets per member|
 
 ## transcripts
+
 ### transcripts.text
-| | |
-|-|-|
-|default|``|
-|info||
 
 #### transcripts.text.enabled
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`true`|
+|info|enable text transcripts?|
 
 #### transcripts.text.keep_for
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`90`|
+|info|number of days to keep files|
 
 ### transcripts.web
-| | |
-|-|-|
-|default|``|
-|info||
 
 #### transcripts.web.enabled
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`false`|
+|info|enable web archives?|
+
+Please see [this page](https://github.com/eartharoid/DiscordTickets/wiki/Archives).
 
 #### transcripts.web.server
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`'https://tickets.example.com'`|
+|info|Server address **WITHOUT** trailing `/`|
 
+**Note:** Make sure you set your key in `user/.env`.
 
 ## panel
+
 ### panel.title
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`'Support Tickets'`|
+|info|title of panel embed|
 
 ### panel.description
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`'Need help? No problem! React to this panel to create a new support ticket so our Support Team can assist you.'`|
+|info|panel text|
 
 ### panel.reaction
+
 | | |
 |-|-|
-|default|``|
-|info||
-
+|default|`'🧾'`|
+|info|emoji to react to panel with|
 
 ## storage
+
 ### storage.type
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`'sqlite'`|
+|info|Database provider to use|
+|options|`'sqlite'`, `'mysql'`|
 
+Although SQLite is the default, MySQL is highly recommended if you are able to use it as it is much faster.
+
+#### MySQL
+
+1. To use MySQL, first set `storage.type` to `'mysql'` in your config.
+2. Then run `npm i mysql2`.
+3. Edit `user/.env`, setting the `DB_` options.
 
 ## logs
+
 ### logs.files
-| | |
-|-|-|
-|default|``|
-|info||
 
 #### logs.files.enabled
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`true`|
+|info|log everything into `logs/*.log` ?|
 
 #### logs.files.keep_for
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`7`|
+|info|Number of days to keep logs|
 
 ### logs.discord
-| | |
-|-|-|
-|default|``|
-|info||
 
 #### logs.discord.enabled
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`false`|
+|info|Send ticket logs to a Discord channel?|
 
 #### logs.discord.channel
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default||
+|info|Required if above is true. ID of a channel.|
 
 ## debug
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`false`|
+|info|Spam the console?|
 
 ## updater
+
 | | |
 |-|-|
-|default|``|
-|info||
+|default|`true`|
+|info|Bot update alerts?|

@@ -248,7 +248,7 @@ Please see [this page](https://github.com/eartharoid/DiscordTickets/wiki/Archive
 | | |
 |-|-|
 |default|`'🧾'`|
-|info|emoji to react to panel with|
+|info|emoji to react to panel with. either unicode character, or the ID of a custom emoji from your guild|
 
 ## storage
 

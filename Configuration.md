@@ -93,14 +93,18 @@ All configuration files are in `user/`.
 | | |
 |-|-|
 |default|`'#009999'`|
-|info|Colour for embeds|
+|info|A [resolvable colour](https://discord.js.org/#/docs/main/stable/typedef/ColorResolvable) for embeds|
+
+String (`'#ABCDEF'` HEX or `'COLOUR'` name), or RGB array `[0, 153, 153]`.
 
 ## err_colour
 
 | | |
 |-|-|
 |default|`'#E74C3C'`|
-|info|Colour for error embeds|
+|info|A [resolvable colour](https://discord.js.org/#/docs/main/stable/typedef/ColorResolvable) for error embeds|
+
+String (`'#ABCDEF'` HEX or `'COLOUR'` name), or RGB array `[0, 153, 153]`.
 
 ## cooldown
 

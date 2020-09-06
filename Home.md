@@ -8,7 +8,7 @@ See the [README](https://github.com/eartharoid/DiscordTickets#readme) for inform
 
 A server with
 - **at least** 50mb free memory and disk space
-- Node.js v12.x or above (and NPM, Yarn, or PNPM)
+- Node.js v13.x or above (and NPM, Yarn, or PNPM)
 
 ### Download
 

@@ -10,6 +10,8 @@ A server with
 - **at least** 50mb free memory and disk space
 - Node.js v13.x or above (and NPM, Yarn, or PNPM)
 
+If you don't have your own server and intend to use something like REPL.it or other free hosting, please [**READ THIS**](./REPL)!
+
 ### Download
 
 Ideally, clone with Git.

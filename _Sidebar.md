@@ -1,3 +1,4 @@
 - [Getting Started](https://github.com/eartharoid/DiscordTickets/wiki/Home)
 - [Configuration](https://github.com/eartharoid/DiscordTickets/wiki/Configuration)
 - [Web archives](https://github.com/eartharoid/DiscordTickets/wiki/Archives)
+- [Free hosting on REPL](https://github.com/eartharoid/DiscordTickets/wiki/REPL)

@@ -1,4 +1,4 @@
-> REPL is great, but I do **NOT** recommend hosting a Discord bot on it unless you have no other option. A £35 Raspberry Pi is more than enough to host this bot
+> REPL is great, but I do **NOT** recommend hosting a Discord bot on it unless you have no other option. A £35 Raspberry Pi is more than enough to host this bot. Unless you have a premium "hacker" account, you won't be able to make your REPL private, meaning anyone can read through all of your ticket transcripts.
 
 If you want to host the bot using [repl.it](https://repl.it) or other free hosting, you need to make some changes. This is required to ensure no one can steal your bot token (REPL only hides `/.env`, not `/user/.env`)
 

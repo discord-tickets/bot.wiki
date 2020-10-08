@@ -262,14 +262,15 @@ Please see [this page](https://github.com/eartharoid/DiscordTickets/wiki/Archive
 |-|-|
 |default|`'sqlite'`|
 |info|Database provider to use|
-|options|`'sqlite'`, `'mysql'`|
+|options|`'sqlite'`, `'mysql'`, `'mariadb'`, `'postgres'`, `'microsoft'`|
 
-Although SQLite is the default, MySQL is highly recommended if you are able to use it as it is much faster.
+Although SQLite is the default, MySQL (or one of the others) is highly recommended if you are able to use it as it is much faster.
 
-#### MySQL
+#### Using a non-default provider
 
-1. To use MySQL, first set `storage.type` to `'mysql'` in your config.
-2. Then run `npm i mysql2`.
+
+1. Set the database provider name as shown above.
+2. Install the package with NPM (eg: `npm i mysql2`).
 3. Edit `user/.env`, setting the `DB_` options.
 
 ## logs

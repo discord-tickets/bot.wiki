@@ -1,5 +1,19 @@
+# NOTICE
+
 All configuration files are in `user/`.
 
+The following values are **REQUIRED**
+
+1. .env
+ - `TOKEN` - Your Discord bot's token
+2. config.js
+ - `guild` - ID of your Discord server/guild
+ - `staff_role` - ID of your staff role
+ - `tickets.category` - ID of the category channel
+
+***
+
+<!-- auto-generated -->
 # Contents
 
 - [Contents](#contents)

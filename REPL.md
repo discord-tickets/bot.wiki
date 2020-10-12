@@ -2,10 +2,10 @@
 
 If you want to host the bot using [repl.it](https://repl.it) or other free hosting, you need to make some changes. This is required to ensure no one can steal your bot token (REPL only hides `/.env`, not `/user/.env`)
 
-1. Open `/src/index.js`, edit [line 13](https://github.com/eartharoid/DiscordTickets/blob/49b5205713517434db89e46549f3fdeb61581490/src/index.js#L13):
+1. Open `/src/index.js`, edit [line 19](https://github.com/eartharoid/DiscordTickets/blob/49b5205713517434db89e46549f3fdeb61581490/src/index.js#L19):
 ```diff
-- 13 | require('dotenv').config({path: path.join('user/', dev ? 'dev.env' : '.env')}); // replace this
-+ 13 | require('dotenv').config(); // with this
+- 19 | require('dotenv').config({path: path.join('user/', dev ? 'dev.env' : '.env')}); // replace this
++ 19 | require('dotenv').config(); // with this
 ```
 2. Delete `/user/.env`
 3. Create `/.env` and add paste the following:

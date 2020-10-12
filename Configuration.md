@@ -21,8 +21,8 @@ The following values are **REQUIRED**
 - [config.js](#configjs)
 	- [prefix](#prefix)
 	- [name](#name)
-	- [activities](#activities)
-	- [activity_type](#activity_type)
+	- [presences](#presences)
+	- [append_presence](#append_presence)
 	- [colour](#colour)
 	- [err_colour](#err_colour)
 	- [cooldown](#cooldown)
@@ -48,7 +48,7 @@ The following values are **REQUIRED**
 		- [panel.reaction](#panelreaction)
 	- [storage](#storage)
 		- [storage.type](#storagetype)
-			- [MySQL](#mysql)
+			- [Using a non-default provider](#using-a-non-default-provider)
 	- [logs](#logs)
 		- [logs.files](#logsfiles)
 			- [logs.files.enabled](#logsfilesenabled)
@@ -88,19 +88,27 @@ The following values are **REQUIRED**
 |default|`'DiscordTickets'`|
 |info|name of bot, used in log files and errors messages|
 
-## activities
+## presences
 
 | | |
 |-|-|
-|default|`['-new', 'with tickets', 'for new tickets']`|
-|info|array of activities, `\| -help` will be appended (with correct prefix)|
+|default|*an example object*|
+|info|arrary of presence objects (objects should have `name` and `type` properties)|
 
-## activity_type
+Use `%s` to use the prefix (eg: `%snew` would become `-new`).
+
+`type` must be a valid (bot) [ActivityType](https://discord.js.org/#/docs/main/stable/typedef/ActivityType): `PLAYING`, `STREAMING`, `LISTENING`, or `WATCHING`.
+
+## append_presence
 
 | | |
 |-|-|
-|default|`['PLAYING', 'PLAYING', 'WATCHING']`|
-|info|Corrosponds with activites above|
+|default|`' \| %shelp'`|
+|info|String appended the end of the above activities|
+
+Set to an empty string (`''`) if you don't want this.
+Use `%s` to use the prefix (eg: `%shelp` would become `-help`).
+
 
 ## colour
 

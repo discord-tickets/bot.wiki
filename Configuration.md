@@ -284,7 +284,7 @@ Please see [this page](https://github.com/eartharoid/DiscordTickets/wiki/Archive
 |-|-|
 |default|`'sqlite'`|
 |info|Database provider to use|
-|options|`'sqlite'`, `'mysql'`, `'mariadb'`, `'postgres'`, `'microsoft'`|
+|options|`'sqlite'`, `'mysql'`, `'mariadb'`, `'postgre'`, `'microsoft'`|
 
 Although SQLite is the default, MySQL (or one of the others) is highly recommended if you are able to use it as it is much faster.
 

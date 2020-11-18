@@ -25,4 +25,4 @@ DB_PASS=
 
 Note that this video does **not** include the required changes as described above.
 
-[![YouTube video](http://img.youtube.com/vi/k0Y4HBs2Bgk/0.jpg)](http://www.youtube.com/watch?v=k0Y4HBs2Bgk "Make your own Ticket Bot || Discord Ticket Bot || 24/7 Online")
+[![YouTube video](https://img.youtube.com/vi/k0Y4HBs2Bgk/0.jpg)](https://www.youtube.com/watch?v=k0Y4HBs2Bgk "Make your own Ticket Bot || Discord Ticket Bot || 24/7 Online")
